@@ -1,18 +1,3 @@
-iOS 1: 2007
-iOS 2: 2008
-iOS 3: 2009
-iOS 4: 2010
-iOS 5: 2011
-iOS 6: 2012
-iOS 7: 2013
-iOS 8: 2014
-iOS 9: 2015
-iOS 10: 2016
-iOS 11: 2017
-iOS 12: 2018
-iOS 13: 2019
-iOS 14: 2020
-iOS 15: 2021
 VERSIONES DE ANDROID
 Android 0.9 – 18 de Agosto de 2008
 Android 1.0 Apple Pie – Septiembre de 2008
@@ -136,7 +121,7 @@ VERSIONES DE IOS
 •	iOS 11.3.1
 •	iOS 11.5
 •	iOS 11.4.1
-•	iOS 12 2018
+•	**iOS 12 2018**
 •	iOS 12.0.1
 •	iOS 12.1
 •	iOS 12.1.1

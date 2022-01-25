@@ -5,6 +5,7 @@
 ![](https://user-images.githubusercontent.com/92813859/151021733-5522ab51-fa9e-45b5-8d6a-b49a4f247680.png)
 
 **Bibliografía**
+
 Collado, C. (05 de Noviembre de 2021). Andro4ll. Obtenido de https://andro4all.com/guias/android/versiones-android-historia
 
 García, A. (05 de Octubre de 2021). La manzana mordida. Obtenido de https://lamanzanamordida.net/tutoriales/ios/todas-versiones-ios-iphone/

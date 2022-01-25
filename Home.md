@@ -20,5 +20,5 @@ Android 11 – 8 de septiembre de 2020
 Android 12 – octubre de 2021
 # VERSIONES DE IOS
 
-![](![png](https://user-images.githubusercontent.com/92813781/151021020-1066b725-45e3-4a2d-a69d-7039e59ebbac.png))
+![png](https://user-images.githubusercontent.com/92813781/151021020-1066b725-45e3-4a2d-a69d-7039e59ebbac.png)
 

@@ -1,7 +1,7 @@
-# VERSIONES DE Iphone Operating System (IOS)
+# Versiones De Iphone Operating System (IOS)
 
 ![png](https://user-images.githubusercontent.com/92813781/151021020-1066b725-45e3-4a2d-a69d-7039e59ebbac.png)
-# VERSIONES DE ANDROID
+# Versiones De Android
 ![](https://user-images.githubusercontent.com/92813859/151021733-5522ab51-fa9e-45b5-8d6a-b49a4f247680.png)
 
 **Bibliografía**

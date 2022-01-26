@@ -1,4 +1,4 @@
-# VERSIONES DE IOS
+# VERSIONES DE Iphone Operating System (IOS)
 
 ![png](https://user-images.githubusercontent.com/92813781/151021020-1066b725-45e3-4a2d-a69d-7039e59ebbac.png)
 # VERSIONES DE ANDROID
